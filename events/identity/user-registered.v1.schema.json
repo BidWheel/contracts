@@ -6,6 +6,7 @@
       "$ref": "urn:bidwheel:schema:event-envelope:v1"
     },
     {
+      "type": "object",
       "properties": {
         "eventType": {
           "const": "identity.user.registered"
