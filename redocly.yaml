@@ -1,0 +1,9 @@
+extends:
+  - recommended
+
+apis:
+  identity@v1:
+    root: openapi/identity.yaml
+
+rules:
+  info-license: off

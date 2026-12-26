@@ -1,0 +1,19 @@
+{
+  "name": "contracts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "lint": "redocly lint",
+    "bundle": "redocly bundle identity@v1 --output dist/identity.yaml"
+  },
+  "keywords": [],
+  "author": "Oleksandr Shtonda",
+  "license": "ISC",
+  "description": "Contracts repository",
+  "devDependencies": {
+    "@redocly/cli": "1.34.25"
+  }
+}

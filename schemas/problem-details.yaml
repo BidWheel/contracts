@@ -1,0 +1,40 @@
+type: object
+
+required:
+  - type
+  - title
+  - status
+  - code
+  - requestId
+
+properties:
+  type:
+    type: string
+    format: uri-reference
+    example: about:blank
+
+  title:
+    type: string
+    example: Bad Request
+
+  status:
+    type: integer
+    minimum: 400
+    maximum: 599
+    example: 400
+
+  detail:
+    type: string
+    example: Email address is invalid.
+
+  instance:
+    type: string
+    format: uri-reference
+
+  code:
+    type: string
+    example: INVALID_EMAIL
+
+  requestId:
+    type: string
+    format: uuid
