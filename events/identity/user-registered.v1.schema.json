@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:bidwheel:event:identity:user-registered:v1",
+  "allOf": [
+    {
+      "$ref": "urn:bidwheel:schema:event-envelope:v1"
+    },
+    {
+      "properties": {
+        "eventType": {
+          "const": "identity.user.registered"
+        },
+        "schemaVersion": {
+          "const": 1
+        },
+        "producer": {
+          "const": "identity-service"
+        },
+        "payload": {
+          "type": "object",
+          "required": ["userId", "role"],
+          "properties": {
+            "userId": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "role": {
+              "type": "string",
+              "enum": ["buyer", "dealer"]
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

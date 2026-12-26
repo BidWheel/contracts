@@ -1,0 +1,11 @@
+{
+  "eventId": "01941f29-7c00-7000-8000-000000000001",
+  "eventType": "identity.user.registered",
+  "schemaVersion": 1,
+  "occurredAt": "2026-12-26T12:00:00Z",
+  "producer": "identity-service",
+  "payload": {
+    "userId": "01941f29-7c00-7000-8000-000000000002",
+    "role": "buyer"
+  }
+}
